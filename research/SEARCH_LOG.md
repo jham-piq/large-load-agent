@@ -1464,3 +1464,35 @@ Use this to refine search queries and identify coverage gaps over time.
 - **Unknown** (KY, Announced, 1800 MW)
   - Source: U.S. Department of Energy (2026-07-29)
   - Found via: KY data center announced planned 2026 MW developer MISO utility; DOE site-selection announcement
+
+## 2026-11-30 — WECC (Western Interconnection, excl. California) (delta run)
+
+### New projects (+4)
+
+- **Buckeye Energy Campus** (AZ, Planned, 300 MW)
+  - Source: Data Center Dynamics (2026-11-25)
+  - Found via: AZ data center announced planned 2026; reported following Buckeye Planning and Zoning Commission CUP action on November 24.
+- **Southwest Crossing Phase II** (AZ, Early Stage, 400 MW)
+  - Source: Data Center Dynamics (2026-11-25)
+  - Found via: AZ data center announced planned 2026; surfaced in November 18 Eloy planning review coverage.
+- **Casa Grande Tech Center** (AZ, Early Stage)
+  - Source: Data Center Dynamics (2026-11-25)
+  - Found via: AZ data center announced planned 2026; reported after the Casa Grande Planning and Zoning Commission tabled the redevelopment rezoning request.
+- **Vantage Trident Data Center at Windler** (CO, Cancelled, 500 MW)
+  - Source: Data Center Dynamics (2026-11-24)
+  - Found via: CO data center announced planned 2026 and stage-change searches; cancellation was reported November 24.
+
+## 2026-11-30 — PJM (Mid-Atlantic & Midwest) (delta run)
+
+### New projects (+1)
+
+- **AWS Wade Drive Data Center** (VA, Early Stage)
+  - Source: Data Center Dynamics (2026-11-16)
+  - Found via: Amazon AWS hyperscaler check; Data Center Dynamics land-acquisition reporting
+
+### Stage updates (2)
+
+- **Project Country Roads**: Early Stage → Planned
+  - West Virginia certified LM Core Energy Services' Boone County project as a high-impact data center. Reporting described an ultimate build-out of up to 10 GW, with project materials outlining an initial 50 MW deployment and a 1,000 MW target by Q4 2028; Appalachian Power has provided a conceptual service plan.
+- **AWS Wilmington Data Center Campus**: Planned → Planned
+  - Wilmington Planning Commission approved AWS's Cosler Farm site plan 4-1 on November 10, 2026, incorporating commitments covering noise, backup generation, lighting, water use, environmental protection, and construction traffic. The approval is under appeal and remaining permits are still required.

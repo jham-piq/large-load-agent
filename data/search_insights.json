@@ -164,8 +164,8 @@
     "last_updated": "2026-11-09"
   },
   "WECC": {
-    "total_runs": 16,
-    "total_finds": 15,
+    "total_runs": 17,
+    "total_finds": 19,
     "sources": {
       "PowerOnline": 1,
       "Goodman Group": 2,
@@ -177,7 +177,7 @@
       "The Washington Sun": 1,
       "Axios Colorado Springs": 1,
       "Albuquerque Journal": 1,
-      "Data Center Dynamics": 1,
+      "Data Center Dynamics": 5,
       "Cochise County": 1,
       "California Energy Commission": 1,
       "Campbell County": 1
@@ -195,36 +195,40 @@
       "CA data center announced planned 2026 search; independently corroborated through Data Center Dynamics reporting.": 1,
       "AZ data center announced planned 2026; Cochise County application-status page and legal notice.": 1,
       "CA data center announced planned 2026; California Energy Commission Notice of Preparation docketed November 5, 2026.": 1,
-      "WY data center announced planned 2026 search; Campbell County public-hearing materials.": 1
+      "WY data center announced planned 2026 search; Campbell County public-hearing materials.": 1,
+      "AZ data center announced planned 2026; reported following Buckeye Planning and Zoning Commission CUP action on November 24.": 1,
+      "AZ data center announced planned 2026; surfaced in November 18 Eloy planning review coverage.": 1,
+      "AZ data center announced planned 2026; reported after the Casa Grande Planning and Zoning Commission tabled the redevelopment rezoning request.": 1,
+      "CO data center announced planned 2026 and stage-change searches; cancellation was reported November 24.": 1
     },
     "states_with_finds": {
       "NV": 2,
       "CA": 5,
       "WY": 2,
-      "AZ": 2,
+      "AZ": 5,
       "NM": 2,
       "ID": 1,
-      "CO": 1
+      "CO": 2
     },
     "states_no_finds_streak": {
-      "NV": 8,
-      "CA": 1,
-      "WY": 0,
-      "AZ": 1,
-      "CO": 6,
-      "NM": 4,
-      "ID": 6
+      "NV": 9,
+      "CA": 2,
+      "WY": 1,
+      "AZ": 0,
+      "CO": 0,
+      "NM": 5,
+      "ID": 7
     },
-    "last_updated": "2026-11-23"
+    "last_updated": "2026-11-30"
   },
   "PJM": {
-    "total_runs": 21,
-    "total_finds": 29,
+    "total_runs": 22,
+    "total_finds": 30,
     "sources": {
       "Tom's Hardware": 2,
       "TechRadar": 3,
       "NC DEQ": 3,
-      "Data Center Dynamics": 2,
+      "Data Center Dynamics": 3,
       "WHYY": 2,
       "Engineering News-Record": 1,
       "West Virginia Public Broadcasting": 3,
@@ -266,13 +270,14 @@
       "KY data center announced planned 2026; current Kentucky Power PSC filing and TeraWulf large-load agreement update.": 1,
       "Amazon AWS data center VA, MD, PA, OH, IN, IL, WV, DE, NJ, MI, NC, KY, TN 2026; November 10 Wilmington site-plan approval.": 1,
       "IN data center announced planned 2026; IDEM air-permit hearing held November 10.": 1,
-      "IN data center announced planned 2026 and utility/stage-change searches; November 10 reporting on the incentive-package committee vote.": 1
+      "IN data center announced planned 2026 and utility/stage-change searches; November 10 reporting on the incentive-package committee vote.": 1,
+      "Amazon AWS hyperscaler check; Data Center Dynamics land-acquisition reporting": 1
     },
     "states_with_finds": {
       "PA": 9,
       "TN": 1,
       "NC": 3,
-      "VA": 3,
+      "VA": 4,
       "OH": 2,
       "NJ": 1,
       "KY": 3,
@@ -280,17 +285,17 @@
       "IN": 3
     },
     "states_no_finds_streak": {
-      "PA": 5,
-      "TN": 19,
-      "NC": 14,
-      "VA": 3,
-      "OH": 1,
-      "NJ": 11,
-      "KY": 1,
-      "WV": 2,
-      "IN": 1
+      "PA": 6,
+      "TN": 20,
+      "NC": 15,
+      "VA": 0,
+      "OH": 2,
+      "NJ": 12,
+      "KY": 2,
+      "WV": 3,
+      "IN": 2
     },
-    "last_updated": "2026-11-23"
+    "last_updated": "2026-11-30"
   },
   "ERCOT": {
     "total_runs": 16,

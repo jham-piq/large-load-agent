@@ -1496,3 +1496,91 @@ Use this to refine search queries and identify coverage gaps over time.
   - West Virginia certified LM Core Energy Services' Boone County project as a high-impact data center. Reporting described an ultimate build-out of up to 10 GW, with project materials outlining an initial 50 MW deployment and a 1,000 MW target by Q4 2028; Appalachian Power has provided a conceptual service plan.
 - **AWS Wilmington Data Center Campus**: Planned → Planned
   - Wilmington Planning Commission approved AWS's Cosler Farm site plan 4-1 on November 10, 2026, incorporating commitments covering noise, backup generation, lighting, water use, environmental protection, and construction traffic. The approval is under appeal and remaining permits are still required.
+
+## 2026-12-07 — NYISO (New York) (delta run)
+
+### New projects (+1)
+
+- **NorthStar Technology Center Data Center** (NY, Early Stage, 40 MW)
+  - Source: WPTZ NBC5 (2026-12-03)
+  - Found via: Post-window New York data-center project search; Chazy Planning Board notice and local reporting.
+
+## 2026-12-07 — WECC (Western Interconnection, excl. California) (delta run)
+
+### New projects (+3)
+
+- **Colovore RNO2 Data Center** (NV, Planned)
+  - Source: Nevada Governor's Office of Economic Development (2026-12-07)
+  - Found via: NV new-announcement search; official GOED December 7 board packet.
+- **Microsoft RNO12 Data Center** (NV, Planned)
+  - Source: Nevada Governor's Office of Economic Development (2026-12-07)
+  - Found via: Microsoft hyperscaler check; official GOED December 7 board packet.
+- **Wok LLC Data Center** (NV, Early Stage)
+  - Source: Nevada Governor's Office of Economic Development (2026-12-07)
+  - Found via: NV new-announcement search; official GOED December 7 board agenda.
+
+## 2026-12-07 — SERC (Southeast) (delta run)
+
+### New projects (+1)
+
+- **Google Columbia County Data Center Campus (White Oak Technology Park)** (GA, Under Construction, 1900 MW)
+  - Source: Georgia Public Broadcasting (2026-12-03)
+  - Found via: GA state-announcement and Google hyperscaler searches; formal investment announcement within the search window.
+
+## 2026-12-07 — PJM (Mid-Atlantic & Midwest) (delta run)
+
+### New projects (+2)
+
+- **Amazon Data Services Kline Township Data Center Campus** (PA, Planned, 620 MW)
+  - Source: Pennsylvania Department of Environmental Protection (2026-12-04)
+  - Found via: PA data center announced planned 2026 search; December 4 PA DEP GRID-consent-order announcement.
+- **QTS Salem Township Data Center Campus** (PA, Planned)
+  - Source: Pennsylvania Department of Environmental Protection (2026-12-04)
+  - Found via: PA data center announced planned 2026 search; December 4 PA DEP GRID-consent-order announcement.
+
+## 2026-12-07 — ISO-NE (New England) (delta run)
+
+### Stage updates (3)
+
+- **JGT2 / Sentinel Data Centers Jay Mill**: On Hold → Planned
+  - JGT2's Site Location of Development Act amendment application to redevelop part of the former Androscoggin mill as a computing data center was accepted for processing, reviving the previously paused project.
+- **ReNew Developers Old Amston Road Data Centers**: Early Stage → Planned
+  - ReNew Developers submitted a zoning-change application for the Old Amston Road project, which includes two buildings and a 20,000-square-foot data center; the application predates and is not affected by the town's proposed moratorium.
+- **Global Common Cromwell Data Center Campus**: Early Stage → On Hold
+  - Cromwell Planning and Zoning unanimously approved a six-month moratorium on new data-center applications. Global Common said it would not submit an application before the moratorium takes effect; reporting describes the action as stalling the proposed campus.
+
+## 2026-12-07 — ERCOT (Texas) (delta run)
+
+### New projects (+6)
+
+- **Edged Energy – Project Ranger / AUS01-1 (Maxwell)** (TX, Under Construction, 528 MW)
+  - Source: Dock Line Magazine (2026-12-01)
+  - Found via: Texas AI Data Center Intelligence Hub follow-up; public Edged response posted by Martindale after the search-window start.
+- **Amazon AWS – Comanche Peak Data Center Campus** (TX, Under Construction, 1200 MW)
+  - Source: Public Utility Commission of Texas (2026-12-01)
+  - Found via: ERCOT/PUCT large-load and net-metering follow-up; December 1 proposed order and December 4 party filings.
+- **Bryant Ranch AI Data Center Campus** (TX, Announced, 486 MW)
+  - Source: Vistra (2026-12-02)
+  - Found via: site:datacenterdynamics.com TX data center 2026 follow-up and company announcement.
+- **Coravel – ACS DFW14 and DFW15 Hicks Field** (TX, Planned)
+  - Source: Data Center Dynamics (2026-12-04)
+  - Found via: site:datacenterdynamics.com TX data center 2026.
+- **Fluidstack Cameron County AI Campus – HRL 101 and HRL 102** (TX, Under Construction, 1500 MW)
+  - Source: Data Center Dynamics (2026-12-04)
+  - Found via: site:datacenterdynamics.com TX data center 2026.
+- **Southridge Data Center (Sandow Lakes Ranch)** (TX, Announced)
+  - Source: Data Center Dynamics (2026-12-04)
+  - Found via: site:datacenterdynamics.com TX data center 2026 and SoftBank follow-up reporting.
+
+### Stage updates (1)
+
+- **OpenAI – SB Energy Data Center (Milam County)**: On Hold → Under Construction
+  - DCD reported that SB Energy's Freebird campus in Milam County, a 1.2 GW OpenAI/Stargate project, has its first phase already under construction.
+
+## 2026-12-07 — MISO (Midcontinent) (delta run)
+
+### New projects (+1)
+
+- **Link Logistics Project Sunflower Data Center Campus** (MN, Early Stage, 252 MW)
+  - Source: Data Center Dynamics (2026-11-25)
+  - Found via: Data Center Dynamics industry-tracker search; corroborated by City of Fridley Project Sunflower materials.

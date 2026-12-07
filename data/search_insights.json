@@ -1,7 +1,7 @@
 {
   "SERC": {
-    "total_runs": 20,
-    "total_finds": 23,
+    "total_runs": 21,
+    "total_finds": 24,
     "sources": {
       "Fluor": 1,
       "TechRadar": 2,
@@ -18,7 +18,8 @@
       "Spectrum News 9": 1,
       "Baxtel": 1,
       "Colliers Alabama": 1,
-      "WREG News Channel 3": 1
+      "WREG News Channel 3": 1,
+      "Georgia Public Broadcasting": 1
     },
     "queries": {
       "KY data center announced planned 2026": 1,
@@ -39,14 +40,15 @@
       "FL data center announced planned 2026 search; post-cutoff local reporting on the public workshop and permit application.": 1,
       "GA data center announced planned 2026 search; Baxtel follow-up on the county moratorium.": 1,
       "AL new-announcement and stage-change searches; post-window final-entitlement update.": 1,
-      "TN new-announcement search and hyperscaler/industry follow-up coverage.": 1
+      "TN new-announcement search and hyperscaler/industry follow-up coverage.": 1,
+      "GA state-announcement and Google hyperscaler searches; formal investment announcement within the search window.": 1
     },
     "states_with_finds": {
       "KY": 2,
       "TN": 3,
       "NC": 4,
       "LA": 1,
-      "GA": 5,
+      "GA": 6,
       "FL": 2,
       "VA": 2,
       "MS": 1,
@@ -54,18 +56,18 @@
       "AL": 1
     },
     "states_no_finds_streak": {
-      "KY": 6,
-      "TN": 0,
-      "NC": 6,
-      "LA": 14,
-      "GA": 1,
-      "FL": 1,
-      "VA": 3,
-      "MS": 3,
-      "SC": 2,
-      "AL": 0
+      "KY": 7,
+      "TN": 1,
+      "NC": 7,
+      "LA": 15,
+      "GA": 0,
+      "FL": 2,
+      "VA": 4,
+      "MS": 4,
+      "SC": 3,
+      "AL": 1
     },
-    "last_updated": "2026-11-23"
+    "last_updated": "2026-12-07"
   },
   "SPP": {
     "total_runs": 21,
@@ -141,31 +143,33 @@
     "last_updated": "2026-11-23"
   },
   "NYISO": {
-    "total_runs": 9,
-    "total_finds": 5,
+    "total_runs": 10,
+    "total_finds": 6,
     "sources": {
       "PR Newswire": 2,
       "GlobeNewswire": 1,
       "Is a Data Center Coming": 1,
-      "National Grid": 1
+      "National Grid": 1,
+      "WPTZ NBC5": 1
     },
     "queries": {
       "Industry tracker search": 2,
       "PR Newswire": 1,
       "Surfaced in the NYISO and industry-tracker search review through a September 25 filing-status update.": 1,
-      "Utility large-load search; National Grid's October 2026 Micron construction update": 1
+      "Utility large-load search; National Grid's October 2026 Micron construction update": 1,
+      "Post-window New York data-center project search; Chazy Planning Board notice and local reporting.": 1
     },
     "states_with_finds": {
-      "NY": 5
+      "NY": 6
     },
     "states_no_finds_streak": {
-      "NY": 1
+      "NY": 0
     },
-    "last_updated": "2026-11-09"
+    "last_updated": "2026-12-07"
   },
   "WECC": {
-    "total_runs": 17,
-    "total_finds": 19,
+    "total_runs": 18,
+    "total_finds": 22,
     "sources": {
       "PowerOnline": 1,
       "Goodman Group": 2,
@@ -180,7 +184,8 @@
       "Data Center Dynamics": 5,
       "Cochise County": 1,
       "California Energy Commission": 1,
-      "Campbell County": 1
+      "Campbell County": 1,
+      "Nevada Governor's Office of Economic Development": 3
     },
     "queries": {
       "Hyperscaler check for Google data centers in NV": 1,
@@ -199,10 +204,13 @@
       "AZ data center announced planned 2026; reported following Buckeye Planning and Zoning Commission CUP action on November 24.": 1,
       "AZ data center announced planned 2026; surfaced in November 18 Eloy planning review coverage.": 1,
       "AZ data center announced planned 2026; reported after the Casa Grande Planning and Zoning Commission tabled the redevelopment rezoning request.": 1,
-      "CO data center announced planned 2026 and stage-change searches; cancellation was reported November 24.": 1
+      "CO data center announced planned 2026 and stage-change searches; cancellation was reported November 24.": 1,
+      "NV new-announcement search; official GOED December 7 board packet.": 1,
+      "Microsoft hyperscaler check; official GOED December 7 board packet.": 1,
+      "NV new-announcement search; official GOED December 7 board agenda.": 1
     },
     "states_with_finds": {
-      "NV": 2,
+      "NV": 5,
       "CA": 5,
       "WY": 2,
       "AZ": 5,
@@ -211,19 +219,19 @@
       "CO": 2
     },
     "states_no_finds_streak": {
-      "NV": 9,
-      "CA": 2,
-      "WY": 1,
-      "AZ": 0,
-      "CO": 0,
-      "NM": 5,
-      "ID": 7
+      "NV": 0,
+      "CA": 3,
+      "WY": 2,
+      "AZ": 1,
+      "CO": 1,
+      "NM": 6,
+      "ID": 8
     },
-    "last_updated": "2026-11-30"
+    "last_updated": "2026-12-07"
   },
   "PJM": {
-    "total_runs": 22,
-    "total_finds": 30,
+    "total_runs": 23,
+    "total_finds": 32,
     "sources": {
       "Tom's Hardware": 2,
       "TechRadar": 3,
@@ -243,7 +251,8 @@
       "Kentucky Power": 1,
       "Data Center Fights": 1,
       "Indiana Department of Environmental Management": 1,
-      "Axios Indianapolis": 1
+      "Axios Indianapolis": 1,
+      "Pennsylvania Department of Environmental Protection": 2
     },
     "queries": {
       "PA data center announced planned 2026": 3,
@@ -271,10 +280,11 @@
       "Amazon AWS data center VA, MD, PA, OH, IN, IL, WV, DE, NJ, MI, NC, KY, TN 2026; November 10 Wilmington site-plan approval.": 1,
       "IN data center announced planned 2026; IDEM air-permit hearing held November 10.": 1,
       "IN data center announced planned 2026 and utility/stage-change searches; November 10 reporting on the incentive-package committee vote.": 1,
-      "Amazon AWS hyperscaler check; Data Center Dynamics land-acquisition reporting": 1
+      "Amazon AWS hyperscaler check; Data Center Dynamics land-acquisition reporting": 1,
+      "PA data center announced planned 2026 search; December 4 PA DEP GRID-consent-order announcement.": 2
     },
     "states_with_finds": {
-      "PA": 9,
+      "PA": 11,
       "TN": 1,
       "NC": 3,
       "VA": 4,
@@ -285,26 +295,26 @@
       "IN": 3
     },
     "states_no_finds_streak": {
-      "PA": 6,
-      "TN": 20,
-      "NC": 15,
-      "VA": 0,
-      "OH": 2,
-      "NJ": 12,
-      "KY": 2,
-      "WV": 3,
-      "IN": 2
+      "PA": 0,
+      "TN": 21,
+      "NC": 16,
+      "VA": 1,
+      "OH": 3,
+      "NJ": 13,
+      "KY": 3,
+      "WV": 4,
+      "IN": 3
     },
-    "last_updated": "2026-11-30"
+    "last_updated": "2026-12-07"
   },
   "ERCOT": {
-    "total_runs": 16,
-    "total_finds": 33,
+    "total_runs": 17,
+    "total_finds": 39,
     "sources": {
       "Google Data Centers": 1,
       "Meta Newsroom": 2,
       "Tom's Hardware": 2,
-      "Data Center Dynamics": 15,
+      "Data Center Dynamics": 18,
       "Soluna": 1,
       "Bitdeer Technologies Group": 1,
       "Amazon": 1,
@@ -317,7 +327,10 @@
       "Cottle County": 1,
       "Reuters": 1,
       "STN": 1,
-      "Giga Energy": 1
+      "Giga Energy": 1,
+      "Dock Line Magazine": 1,
+      "Public Utility Commission of Texas": 1,
+      "Vistra": 1
     },
     "queries": {
       "Google data center TX 2026": 1,
@@ -342,15 +355,20 @@
       "Stage-change and regional search; local incentive approval was reported after the November 9 Commissioners Court action. ([texasconstructionhub.com](https://www.texasconstructionhub.com/stories/cottle-county-project-matter-11b-incentives-approved?utm_source=openai))": 1,
       "Required Texas announcement and hyperscaler searches; Reuters reported the project and Starbase incentive process, while subsequent reporting detailed the 748 MW turbine filing. ([investing.com](https://www.investing.com/news/stock-market-news/spacex-plans-24-billion-gas-power-plant-data-center-project-in-texas-5013083?utm_source=openai))": 1,
       "Surfaced through the required site:datacenterdynamics.com TX 2026 search and confirmed through STN's November 18 partnership announcement.": 1,
-      "Surfaced through the required site:datacenterdynamics.com TX 2026 search and confirmed through Giga Energy's November 17 lease announcement.": 1
+      "Surfaced through the required site:datacenterdynamics.com TX 2026 search and confirmed through Giga Energy's November 17 lease announcement.": 1,
+      "Texas AI Data Center Intelligence Hub follow-up; public Edged response posted by Martindale after the search-window start.": 1,
+      "ERCOT/PUCT large-load and net-metering follow-up; December 1 proposed order and December 4 party filings.": 1,
+      "site:datacenterdynamics.com TX data center 2026 follow-up and company announcement.": 1,
+      "site:datacenterdynamics.com TX data center 2026.": 2,
+      "site:datacenterdynamics.com TX data center 2026 and SoftBank follow-up reporting.": 1
     },
     "states_with_finds": {
-      "TX": 33
+      "TX": 39
     },
     "states_no_finds_streak": {
       "TX": 0
     },
-    "last_updated": "2026-11-23"
+    "last_updated": "2026-12-07"
   },
   "CAISO": {
     "total_runs": 10,
@@ -384,7 +402,7 @@
     "last_updated": "2026-11-23"
   },
   "NEISO": {
-    "total_runs": 7,
+    "total_runs": 8,
     "total_finds": 7,
     "sources": {
       "New Hampshire Public Radio": 2,
@@ -409,15 +427,15 @@
       "CT": 2
     },
     "states_no_finds_streak": {
-      "NH": 1,
-      "MA": 0,
-      "CT": 2
+      "NH": 2,
+      "MA": 1,
+      "CT": 3
     },
-    "last_updated": "2026-11-16"
+    "last_updated": "2026-12-07"
   },
   "MISO": {
-    "total_runs": 1,
-    "total_finds": 32,
+    "total_runs": 2,
+    "total_finds": 33,
     "sources": {
       "Citizens Utility Board of Minnesota": 2,
       "MISO": 1,
@@ -430,7 +448,7 @@
       "Michigan Public Service Commission": 1,
       "Indiana Department of Environmental Management": 1,
       "Data Center Fights": 1,
-      "Data Center Dynamics": 5,
+      "Data Center Dynamics": 6,
       "Meta Data Centers": 1,
       "Applied Digital": 1,
       "Western Dakota Energy Association": 1,
@@ -462,10 +480,11 @@
       "ND data center announced planned 2026 MW developer MISO; utility service agreement and county permitting research": 1,
       "SD data center announced planned 2026 MW developer MISO; local rezoning and Xcel Energy substation research": 1,
       "KY data center announced planned 2026 MW developer MISO utility; Kentucky PSC and Big Rivers Electric briefing": 1,
-      "KY data center announced planned 2026 MW developer MISO utility; DOE site-selection announcement": 1
+      "KY data center announced planned 2026 MW developer MISO utility; DOE site-selection announcement": 1,
+      "Data Center Dynamics industry-tracker search; corroborated by City of Fridley Project Sunflower materials.": 1
     },
     "states_with_finds": {
-      "MN": 4,
+      "MN": 5,
       "IA": 11,
       "WI": 3,
       "MI": 2,
@@ -480,18 +499,18 @@
     },
     "states_no_finds_streak": {
       "MN": 0,
-      "IL": 0,
-      "LA": 0,
-      "SD": 0,
-      "IA": 0,
-      "MI": 0,
-      "IN": 0,
-      "KY": 0,
-      "ND": 0,
-      "WI": 0,
-      "MS": 0,
-      "AR": 0
+      "IL": 1,
+      "LA": 1,
+      "SD": 1,
+      "IA": 1,
+      "MI": 1,
+      "IN": 1,
+      "KY": 1,
+      "ND": 1,
+      "WI": 1,
+      "MS": 1,
+      "AR": 1
     },
-    "last_updated": "2026-11-23"
+    "last_updated": "2026-12-07"
   }
 }

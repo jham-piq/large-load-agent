@@ -1584,3 +1584,82 @@ Use this to refine search queries and identify coverage gaps over time.
 - **Link Logistics Project Sunflower Data Center Campus** (MN, Early Stage, 252 MW)
   - Source: Data Center Dynamics (2026-11-25)
   - Found via: Data Center Dynamics industry-tracker search; corroborated by City of Fridley Project Sunflower materials.
+
+## 2026-12-15 — WECC (Western Interconnection, excl. California) (delta run)
+
+### New projects (+2)
+
+- **Falls Ranch Industrial Park Data Center Campus** (WY, Early Stage, 1250 MW)
+  - Source: Natrona County (2026-12-08)
+  - Found via: WY data center announced planned 2026 search; verified through Natrona County PUD agenda materials.
+- **AWS Aurora Data Center Site** (CO, Early Stage)
+  - Source: Data Center Dynamics (2026-12-11)
+  - Found via: CO data center announced planned 2026 and AWS hyperscaler follow-up searches.
+
+### Stage updates (1)
+
+- **US Hwy 191 Data Center Campus (Cochise Supercomputer Campus)**: Early Stage → Planned
+  - Cochise County Planning and Zoning Commission approved SpaceX's SU26-22 special-use authorization for the 6 GW Colossus 3 supercomputing campus along US Highway 191, subject to conditions including water-offset and non-evaporative-cooling requirements.
+
+## 2026-12-15 — CAISO (California) (delta run)
+
+### New projects (+1)
+
+- **NPC Flagship Data Center - San Francisco (1215 Michigan Street)** (CA, On Hold, 50 MW)
+  - Source: San Francisco Standard (2026-11-24)
+  - Found via: Follow-up review of San Francisco moratorium-extension coverage and waterfront data center reporting.
+
+### Stage updates (1)
+
+- **San Francisco Centre AI Data Center Conversion**: Early Stage → On Hold
+  - San Francisco extended its citywide moratorium on new data center approvals for at least 10 months and 15 days, placing the unpermitted SF Centre conversion concept on hold.
+
+## 2026-12-15 — SERC (Southeast) (delta run)
+
+### New projects (+3)
+
+- **Project Flicker Data Center** (AL, Planned)
+  - Source: WBRC (2026-12-08)
+  - Found via: AL state-announcement search; county development-agreement approval reported during the search window.
+- **CoreWeave Indiantown AI Data Center Campus** (FL, Announced, 192 MW)
+  - Source: CoreWeave (2026-12-10)
+  - Found via: FL state-announcement search; CoreWeave announcement dated within the search window.
+- **Microsoft ATL80 Data Center Project** (GA, Planned)
+  - Source: Georgia Environmental Protection Division (2026-12-15)
+  - Found via: GA state-announcement search; Georgia EPD Section 401 permit notice issued within the search window.
+
+## 2026-12-15 — PJM (Mid-Atlantic & Midwest) (delta run)
+
+### Stage updates (2)
+
+- **Monarch Compute Campus**: Planned → On Hold
+  - Nscale began a managed ramp-down and temporary construction pause at the Mason County campus while securing project financing, with resumption targeted for Q1 2027.
+- **AWS Homer City Energy Campus Data Center Campus**: Planned → Planned
+  - Indiana County Planning Commission granted conditional approval for AWS's 36-building campus plan on December 9; required conditions remain outstanding and county officials said work could begin as soon as 2027.
+
+## 2026-12-15 — SPP (Southwest Power Pool) (delta run)
+
+### New projects (+2)
+
+- **Cloverleaf Project Open Sky (Piedmont Campus)** (OK, Planned, 1400 MW)
+  - Source: Piedmont City Council (2026-12-03)
+  - Found via: OK state-announcement, industry-tracker, and stage-change searches; December Piedmont rezoning action.
+- **Microsoft Cheyenne Large-Load Expansion (Highlands, Reed and Swain)** (WY, Planned)
+  - Source: Data Center Dynamics (2026-11-26)
+  - Found via: Microsoft hyperscaler check and Data Center Dynamics industry-tracker search; FERC-related utility filing dated November 25, 2026.
+
+## 2026-12-15 — ERCOT (Texas) (delta run)
+
+### New projects (+1)
+
+- **Project Stampede** (TX, On Hold, 400 MW)
+  - Source: Bloomberg News (2026-12-10)
+  - Found via: Stage-change search; Bloomberg reported Rowan's December 10 construction pause.
+
+## 2026-12-15 — MISO (Midcontinent) (delta run)
+
+### New projects (+1)
+
+- **Apple Project Morgan WKE.02 Data Center** (IA, Early Stage)
+  - Source: Axios Des Moines (2026-12-11)
+  - Found via: Apple hyperscaler check and Waukee planning-document reporting

@@ -1,12 +1,12 @@
 {
   "SERC": {
-    "total_runs": 22,
-    "total_finds": 27,
+    "total_runs": 23,
+    "total_finds": 31,
     "sources": {
       "Fluor": 1,
       "TechRadar": 2,
       "NC DEQ": 2,
-      "Tom's Hardware": 2,
+      "Tom's Hardware": 3,
       "Axios": 3,
       "Data Center Dynamics": 2,
       "CleanSpark, Inc.": 1,
@@ -22,7 +22,8 @@
       "Georgia Public Broadcasting": 1,
       "WBRC": 1,
       "CoreWeave": 1,
-      "Georgia Environmental Protection Division": 1
+      "Georgia Environmental Protection Division": 1,
+      "South Carolina Public Radio": 3
     },
     "queries": {
       "KY data center announced planned 2026": 1,
@@ -47,33 +48,35 @@
       "GA state-announcement and Google hyperscaler searches; formal investment announcement within the search window.": 1,
       "AL state-announcement search; county development-agreement approval reported during the search window.": 1,
       "FL state-announcement search; CoreWeave announcement dated within the search window.": 1,
-      "GA state-announcement search; Georgia EPD Section 401 permit notice issued within the search window.": 1
+      "GA state-announcement search; Georgia EPD Section 401 permit notice issued within the search window.": 1,
+      "SC data center announced planned 2026; Spartanburg County approval coverage": 3,
+      "Microsoft hyperscaler check; December update on Prime Group Holdings' Microsoft partnership": 1
     },
     "states_with_finds": {
       "KY": 2,
       "TN": 3,
       "NC": 4,
       "LA": 1,
-      "GA": 7,
+      "GA": 8,
       "FL": 3,
       "VA": 2,
       "MS": 1,
-      "SC": 2,
+      "SC": 5,
       "AL": 2
     },
     "states_no_finds_streak": {
-      "KY": 8,
-      "TN": 2,
-      "NC": 8,
-      "LA": 16,
+      "KY": 9,
+      "TN": 3,
+      "NC": 9,
+      "LA": 17,
       "GA": 0,
-      "FL": 0,
-      "VA": 5,
-      "MS": 5,
-      "SC": 4,
-      "AL": 0
+      "FL": 1,
+      "VA": 6,
+      "MS": 6,
+      "SC": 0,
+      "AL": 1
     },
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-21"
   },
   "SPP": {
     "total_runs": 22,
@@ -152,29 +155,31 @@
     "last_updated": "2026-12-15"
   },
   "NYISO": {
-    "total_runs": 10,
-    "total_finds": 6,
+    "total_runs": 11,
+    "total_finds": 7,
     "sources": {
       "PR Newswire": 2,
       "GlobeNewswire": 1,
       "Is a Data Center Coming": 1,
       "National Grid": 1,
-      "WPTZ NBC5": 1
+      "WPTZ NBC5": 1,
+      "Micron Technology": 1
     },
     "queries": {
       "Industry tracker search": 2,
       "PR Newswire": 1,
       "Surfaced in the NYISO and industry-tracker search review through a September 25 filing-status update.": 1,
       "Utility large-load search; National Grid's October 2026 Micron construction update": 1,
-      "Post-window New York data-center project search; Chazy Planning Board notice and local reporting.": 1
+      "Post-window New York data-center project search; Chazy Planning Board notice and local reporting.": 1,
+      "NY data-center and large-load search review; official Micron announcement published December 17, 2026.": 1
     },
     "states_with_finds": {
-      "NY": 6
+      "NY": 7
     },
     "states_no_finds_streak": {
       "NY": 0
     },
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-21"
   },
   "WECC": {
     "total_runs": 19,
@@ -320,13 +325,13 @@
     "last_updated": "2026-12-15"
   },
   "ERCOT": {
-    "total_runs": 18,
-    "total_finds": 40,
+    "total_runs": 19,
+    "total_finds": 42,
     "sources": {
       "Google Data Centers": 1,
       "Meta Newsroom": 2,
       "Tom's Hardware": 2,
-      "Data Center Dynamics": 18,
+      "Data Center Dynamics": 19,
       "Soluna": 1,
       "Bitdeer Technologies Group": 1,
       "Amazon": 1,
@@ -343,7 +348,8 @@
       "Dock Line Magazine": 1,
       "Public Utility Commission of Texas": 1,
       "Vistra": 1,
-      "Bloomberg News": 1
+      "Bloomberg News": 1,
+      "TSMC": 1
     },
     "queries": {
       "Google data center TX 2026": 1,
@@ -374,15 +380,17 @@
       "site:datacenterdynamics.com TX data center 2026 follow-up and company announcement.": 1,
       "site:datacenterdynamics.com TX data center 2026.": 2,
       "site:datacenterdynamics.com TX data center 2026 and SoftBank follow-up reporting.": 1,
-      "Stage-change search; Bloomberg reported Rowan's December 10 construction pause.": 1
+      "Stage-change search; Bloomberg reported Rowan's December 10 construction pause.": 1,
+      "site:datacenterdynamics.com TX data center 2026; regional large-load and industry-tracker review": 1,
+      "site:datacenterdynamics.com TX 2026; industrial large-load review": 1
     },
     "states_with_finds": {
-      "TX": 40
+      "TX": 42
     },
     "states_no_finds_streak": {
       "TX": 0
     },
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-21"
   },
   "CAISO": {
     "total_runs": 11,
@@ -450,8 +458,8 @@
     "last_updated": "2026-12-07"
   },
   "MISO": {
-    "total_runs": 3,
-    "total_finds": 34,
+    "total_runs": 4,
+    "total_finds": 35,
     "sources": {
       "Citizens Utility Board of Minnesota": 2,
       "MISO": 1,
@@ -470,7 +478,8 @@
       "Western Dakota Energy Association": 1,
       "Big Rivers Electric Corporation": 1,
       "U.S. Department of Energy": 1,
-      "Axios Des Moines": 1
+      "Axios Des Moines": 1,
+      "PermitQuant": 1
     },
     "queries": {
       "MN data center announced planned 2026 MW developer; Minnesota PUC electric-service-agreement tracking": 2,
@@ -499,10 +508,11 @@
       "KY data center announced planned 2026 MW developer MISO utility; Kentucky PSC and Big Rivers Electric briefing": 1,
       "KY data center announced planned 2026 MW developer MISO utility; DOE site-selection announcement": 1,
       "Data Center Dynamics industry-tracker search; corroborated by City of Fridley Project Sunflower materials.": 1,
-      "Apple hyperscaler check and Waukee planning-document reporting": 1
+      "Apple hyperscaler check and Waukee planning-document reporting": 1,
+      "MN data center announced planned 2026 search; local approval follow-up.": 1
     },
     "states_with_finds": {
-      "MN": 5,
+      "MN": 6,
       "IA": 12,
       "WI": 3,
       "MI": 2,
@@ -516,19 +526,19 @@
       "KY": 2
     },
     "states_no_finds_streak": {
-      "MN": 1,
-      "IL": 2,
-      "LA": 2,
-      "SD": 2,
-      "IA": 0,
-      "MI": 2,
-      "IN": 2,
-      "KY": 2,
-      "ND": 2,
-      "WI": 2,
-      "MS": 2,
-      "AR": 2
+      "MN": 0,
+      "IL": 3,
+      "LA": 3,
+      "SD": 3,
+      "IA": 1,
+      "MI": 3,
+      "IN": 3,
+      "KY": 3,
+      "ND": 3,
+      "WI": 3,
+      "MS": 3,
+      "AR": 3
     },
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-21"
   }
 }

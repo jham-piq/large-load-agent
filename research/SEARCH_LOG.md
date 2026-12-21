@@ -1663,3 +1663,62 @@ Use this to refine search queries and identify coverage gaps over time.
 - **Apple Project Morgan WKE.02 Data Center** (IA, Early Stage)
   - Source: Axios Des Moines (2026-12-11)
   - Found via: Apple hyperscaler check and Waukee planning-document reporting
+
+## 2026-12-21 — NYISO (New York) (delta run)
+
+### New projects (+1)
+
+- **Micron Marcy Advanced Packaging Facility** (NY, Announced)
+  - Source: Micron Technology (2026-12-17)
+  - Found via: NY data-center and large-load search review; official Micron announcement published December 17, 2026.
+
+### Stage updates (1)
+
+- **TeraWulf Lake Mariner - CB-4**: Under Construction → Operational
+  - TeraWulf completed and commercially delivered the 168 MW CB-4 building; all four 42 MW data halls are operational and generating contracted lease revenue.
+
+## 2026-12-21 — SERC (Southeast) (delta run)
+
+### New projects (+4)
+
+- **AIB CLT2 Data Center** (SC, Planned, 65 MW)
+  - Source: South Carolina Public Radio (2026-12-15)
+  - Found via: SC data center announced planned 2026; Spartanburg County approval coverage
+- **AIB CLT3 Data Center** (SC, Planned, 50 MW)
+  - Source: South Carolina Public Radio (2026-12-15)
+  - Found via: SC data center announced planned 2026; Spartanburg County approval coverage
+- **AIB CLT4 Data Center** (SC, Planned, 50 MW)
+  - Source: South Carolina Public Radio (2026-12-15)
+  - Found via: SC data center announced planned 2026; Spartanburg County approval coverage
+- **Prime Storage Powers Ferry Place Edge Inference Point** (GA, Under Construction, 18 MW)
+  - Source: Tom's Hardware (2026-12-19)
+  - Found via: Microsoft hyperscaler check; December update on Prime Group Holdings' Microsoft partnership
+
+### Stage updates (1)
+
+- **Fayette Technology Campus**: Announced → Cancelled
+  - Piperton's mayor said the city will not move forward with Big Watt Digital's roughly 1,000-acre proposed Fayette Technology Campus near Interstate 269 and Macon Road.
+
+## 2026-12-21 — ERCOT (Texas) (delta run)
+
+### New projects (+2)
+
+- **TSMC Texas Advanced Semiconductor Manufacturing Campus** (TX, Planned, 180 MW)
+  - Source: TSMC (2026-12-17)
+  - Found via: site:datacenterdynamics.com TX data center 2026; regional large-load and industry-tracker review
+- **Samsung Taylor Fabs 3-5 Expansion** (TX, Announced)
+  - Source: Data Center Dynamics (2026-12-17)
+  - Found via: site:datacenterdynamics.com TX 2026; industrial large-load review
+
+### Stage updates (1)
+
+- **Crusoe – AI Data Center Campus (Abilene)**: Under Construction → Operational
+  - Oracle reported the Abilene Stargate campus fully operational, with 832 MW of IT load across the completed campus. The site totals eight buildings and 1.2 GW of total capacity.
+
+## 2026-12-21 — MISO (Midcontinent) (delta run)
+
+### New projects (+1)
+
+- **Monticello Tech / Edmonson Business Center Data Center Campus** (MN, Planned, 500 MW)
+  - Source: PermitQuant (2026-12-19)
+  - Found via: MN data center announced planned 2026 search; local approval follow-up.
